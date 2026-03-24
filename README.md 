@@ -1,0 +1,19 @@
+TASK:-Reduce Image Size
+
+Objective:
+
+Build an image
+Optimize it using:
+- Alpine base image
+- Multi-stage build
+
+Concepts Tested:
+
+- Image layering
+- Optimization techniques 
+ 
+ 
+ 
+ 
+solution:
+ I used a multi-stage build where the first stage uses Alpine to prepare static files, and the second stage uses Nginx Alpine to serve them. This ensures only necessary files are included in the final image, reducing size and improving efficiency. I also removed default Nginx files and used a foreground process to keep the container running.
